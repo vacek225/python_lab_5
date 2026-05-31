@@ -37,3 +37,8 @@ repos:
         entry: uv run cz check
         args: [--allow-abort, --commit-msg-file]
         stages: [commit-msg]
+      - id: python-compile
+        name: Check Python files can be compiled
+        language: system
+        entry: uv run python -m py_compile
+        types: [python]
